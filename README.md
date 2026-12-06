@@ -31,9 +31,9 @@ Each of the three settings can be seen below in both the Overworld and The Nethe
 
 | Setting                    | Overworld                                                                               | The Nether                                                                           |
 | -------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Outline                    | ![Overworld with ores outlines](assets/outline_overworld_screenshot.png)                | ![The Nether with ores outlines](assets/outline_nether_screenshot.png)               |
-| Outline and Glow (default) | ![Overworld with glowing ores outlines](assets/glow_overworld_screenshot.png)           | ![The Nether with glowing ores outlines](assets/glow_nether_screenshot.png)          |
-| Outline, Glow, and X-ray   | ![Overworld with glowing ores outlines and x-ray](assets/xray_overworld_screenshot.png) | ![The Nether with glowing ores outlines and xray](assets/xray_nether_screenshot.png) |
+| Outline                    | ![Overworld with ore outlines](assets/outline_overworld_screenshot.png)                | ![The Nether with ores outlines](assets/outline_nether_screenshot.png)               |
+| Outline and Glow (default) | ![Overworld with glowing ore outlines](assets/glow_overworld_screenshot.png)           | ![The Nether with glowing ores outlines](assets/glow_nether_screenshot.png)          |
+| Outline, Glow, and X-ray   | ![Overworld with glowing ore outlines and x-ray](assets/xray_overworld_screenshot.png) | ![The Nether with glowing ores outlines and x-ray](assets/xray_nether_screenshot.png) |
 
 ## Ores
 
@@ -58,7 +58,7 @@ All deepslate variants are also included with matching outlines.
 
 ## Comparisons
 
-See how Fluoroscopy compares to other similar outline, glow, and x-ray resource packs on [CurseForge](https://www.curseforge.com/minecraft-bedrock) and [MCPEDL](https://mcpedl.com). It is important to note that Fluoroscopy can be an outline, glow, or x-ray resource pack because it's settings.
+See how Fluoroscopy compares to other similar outline, glow, and x-ray resource packs on [CurseForge](https://www.curseforge.com/minecraft-bedrock) and [MCPEDL](https://mcpedl.com). It is important to note that Fluoroscopy can be an outline, glow, or x-ray resource pack because of its settings.
 
 Features compared are based on the resource pack type. Outline resource packs will not be compared for glow or x-ray features, and glow resource packs will not be compared for x-ray features.
 
@@ -105,7 +105,7 @@ Features compared are based on the resource pack type. Outline resource packs wi
 
 <details>
 
-<summary>Glow Em All by by Azion_Studios</summary>
+<summary>Glow Em All by Azion_Studios</summary>
 
 [CurseForge](https://www.curseforge.com/minecraft-bedrock/texture-packs/glow-em-all-shader)
 [MCPEDL](https://mcpedl.com/glow-em-all-shader/)
