@@ -31,9 +31,9 @@ Each of the three settings can be seen below in both the Overworld and The Nethe
 
 | Setting                    | Overworld                                                                               | The Nether                                                                           |
 | -------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Outline                    | ![Overworld with ore outlines](assets/outline_overworld_screenshot.png)                | ![The Nether with ores outlines](assets/outline_nether_screenshot.png)               |
-| Outline and Glow (default) | ![Overworld with glowing ore outlines](assets/glow_overworld_screenshot.png)           | ![The Nether with glowing ores outlines](assets/glow_nether_screenshot.png)          |
-| Outline, Glow, and X-ray   | ![Overworld with glowing ore outlines and x-ray](assets/xray_overworld_screenshot.png) | ![The Nether with glowing ores outlines and x-ray](assets/xray_nether_screenshot.png) |
+| Outline                    | ![Overworld with ore outlines](assets/outline_overworld_screenshot.png)                | ![The Nether with ore outlines](assets/outline_nether_screenshot.png)               |
+| Outline and Glow (default) | ![Overworld with glowing ore outlines](assets/glow_overworld_screenshot.png)           | ![The Nether with glowing ore outlines](assets/glow_nether_screenshot.png)          |
+| Outline, Glow, and X-ray   | ![Overworld with glowing ore outlines and x-ray](assets/xray_overworld_screenshot.png) | ![The Nether with glowing ore outlines and x-ray](assets/xray_nether_screenshot.png) |
 
 ## Ores
 
